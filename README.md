@@ -100,7 +100,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [awto-pi-lot](https://www.npmjs.com/package/awto-pi-lot) | pi-coding-agent extension that adds PPQ.ai provider and their AutoClaw model | ⬇ 1.1k/mo | 6d ago |
 | 🟢 | [gedpi](https://www.npmjs.com/package/gedpi) | Single-agent Pi package that clarifies requests, documents the spec, and implements work in bounded slices. | ⬇ 1.1k/mo | yesterday |
 | 🟢 | [graphify-pi](https://www.npmjs.com/package/graphify-pi) | Pi extension and skill package that makes graphify knowledge graphs always-on during coding sessions. | ⬇ 1.0k/mo | 19d ago |
-| 🟢 | [mempalace-pi](https://www.npmjs.com/package/mempalace-pi) | MemPalace extension package for pi, adding commands, tools, and save reminders for memory workflows. | ⬇ 1.2k/mo | 15d ago |
+| 🟢 | [mempalace-pi](https://www.npmjs.com/package/mempalace-pi) | MemPalace extension package for pi, adding commands, tools, and save reminders for memory workflows. | ⬇ 1.2k/mo | 16d ago |
 | 🟢 | [nightmanager](https://www.npmjs.com/package/nightmanager) | Finder, Oracle, Manager, and Worker tools for Pi's Nightmanager workflow | ⬇ 1.1k/mo | 2d ago |
 | 🟢 | [oh-my-opencode-pi](https://www.npmjs.com/package/oh-my-opencode-pi) | Pantheon-style multi-agent orchestration for pi, inspired by oh-my-opencode-slim | ⬇ 1.6k/mo | 20d ago |
 | 🟢 | [oira666_pi-subagent](https://www.npmjs.com/package/oira666_pi-subagent) | Subagent extension for Pi coding agent. Delegate tasks to specialized agents. | ⬇ 2.8k/mo | 14d ago |
@@ -189,7 +189,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [pi-themes](https://www.npmjs.com/package/pi-themes) | A collection of major color themes for pi with a theme switcher extension | ⬇ 1.3k/mo | ~1mo ago |
 | 🟢 | [warpdot-dev-craft-agents-oss](https://github.com/warpdot-dev/craft-agents-oss) | electron anthropic claude-agent-sdk mcp bun websocket thin-client multi-llm openapi skills automations oauth desktop-ai github-copilot google-ai chatgpt devtools apache-2 headless-server pi-sdk vscode | ⭐218 | 13d ago |
 | 🟢 | [@aboutlo/pi-smart-edit](https://www.npmjs.com/package/@aboutlo/pi-smart-edit) | A [pi](https://github.com/badlogic/pi) extension that overrides the built-in `edit` tool with whitespace-tolerant matching, designed for local/quantized LLMs. | ⬇ 268/mo | 24d ago |
-| 🟢 | [@adidoes/pi-meep](https://www.npmjs.com/package/@adidoes/pi-meep) | Play a short notification sound when pi finishes responding. | ⬇ 143/mo | 8d ago |
+| 🟢 | [@adidoes/pi-meep](https://www.npmjs.com/package/@adidoes/pi-meep) | Play a short notification sound when pi finishes responding. | ⬇ 143/mo | 9d ago |
 | 🟢 | [@agentapprove/pi](https://www.npmjs.com/package/@agentapprove/pi) | Agent Approve extension for Pi - approve or deny AI agent tool calls from your iPhone and Apple Watch | ⬇ 363/mo | 11d ago |
 | 🟢 | [@agnishc/edb-session-manager](https://www.npmjs.com/package/@agnishc/edb-session-manager) | Pi extension: live widget tracking files changed this session with an inline diff viewer | ⬇ 467/mo | 3d ago |
 | 🟢 | [@ahkohd/pi-yagami-search](https://www.npmjs.com/package/@ahkohd/pi-yagami-search) | Pi package providing Yagami web search tools | ⬇ 952/mo | 20d ago |
@@ -267,7 +267,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [@bergetai/pi-provider-berget](https://www.npmjs.com/package/@bergetai/pi-provider-berget) | Run [Berget AI](https://berget.ai) models inside [Pi](https://pi.dev). | ⬇ 104/mo | 5d ago |
 | 🟢 | [@bitcraft-apps/pi-web-tools](https://www.npmjs.com/package/@bitcraft-apps/pi-web-tools) | Shell-only web search and fetch tools for pi.dev. No API keys. | ⬇ 637/mo | 3d ago |
 | 🟢 | [@blackbelt-technology/pi-agent-dashboard](https://www.npmjs.com/package/@blackbelt-technology/pi-agent-dashboard) | Pi skill that scaffolds new dashboard plugins or augments existing pi-extension projects with dashboard plugin contributions | ⬇ 335/mo | 3d ago |
-| 🟢 | [@braintrust/pi-extension](https://www.npmjs.com/package/@braintrust/pi-extension) | Braintrust extension for pi. Includes automatic tracing for pi sessions, turns, LLM calls, and tool executions to Braintrust. | ⬇ 883/mo | 5d ago |
+| 🟢 | [@braintrust/pi-extension](https://www.npmjs.com/package/@braintrust/pi-extension) | Braintrust extension for pi. Includes automatic tracing for pi sessions, turns, LLM calls, and tool executions to Braintrust. | ⬇ 883/mo | 6d ago |
 | 🟢 | [@burneikis/pi-fzfp](https://www.npmjs.com/package/@burneikis/pi-fzfp) | Fuzzy file picker for pi – fzf-powered @file autocomplete | ⬇ 376/mo | 13d ago |
 | 🟢 | [@calesennett/pi-codex-usage](https://www.npmjs.com/package/@calesennett/pi-codex-usage) | Codex usage footer extension for pi | ⬇ 352/mo | yesterday |
 | 🟢 | [@cansiny0320/pi-mcp-adapter](https://www.npmjs.com/package/@cansiny0320/pi-mcp-adapter) | MCP (Model Context Protocol) adapter extension for Pi coding agent | ⬇ 204/mo | 3d ago |
@@ -334,7 +334,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [@gnoviawan/pi-setup-providers](https://www.npmjs.com/package/@gnoviawan/pi-setup-providers) | Overlay wizard for custom providers and model setup. | ⬇ 230/mo | 14d ago |
 | 🟢 | [@gnoviawan/pi-token-usage](https://www.npmjs.com/package/@gnoviawan/pi-token-usage) | Displays session and project token usage across Pi sessions. | ⬇ 110/mo | 14d ago |
 | 🟢 | [@gnoviawan/pi-tokens-per-second](https://www.npmjs.com/package/@gnoviawan/pi-tokens-per-second) | Shows rolling tokens-per-second in the Pi status bar. | ⬇ 114/mo | 14d ago |
-| 🟢 | [@gogomi/pi-glsl-shader-vision](https://www.npmjs.com/package/@gogomi/pi-glsl-shader-vision) | GLSL fragment shader viewer for Pi Agent — live WebGL preview, Tweakpane uniform controls, presets, probe sheets & video export | ⬇ 959/mo | today |
+| 🟢 | [@gogomi/pi-glsl-shader-vision](https://www.npmjs.com/package/@gogomi/pi-glsl-shader-vision) | GLSL fragment shader viewer for Pi Agent — live WebGL preview, Tweakpane uniform controls, presets, probe sheets & video export | ⬇ 959/mo | yesterday |
 | 🟢 | [@gotgenes/pi-autoformat](https://www.npmjs.com/package/@gotgenes/pi-autoformat) | Pi extension package for prompt-end auto-formatting | ⬇ 177/mo | 6d ago |
 | 🟢 | [@grafana/sigil-pi](https://www.npmjs.com/package/@grafana/sigil-pi) | Pi agent extension for Grafana Sigil AI telemetry | ⬇ 728/mo | 2d ago |
 | 🟢 | [@gtheys/pi-per-commit-spend](https://www.npmjs.com/package/@gtheys/pi-per-commit-spend) | Pi extension that tracks AI spend per git commit across sessions | ⬇ 467/mo | 9d ago |
@@ -386,7 +386,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [@mackor/pi-tasks](https://www.npmjs.com/package/@mackor/pi-tasks) | Persistent shared task lists for Pi agents and MCP clients. | ⬇ 312/mo | yesterday |
 | 🟢 | [@majorgilles/pi-learning-tutor](https://www.npmjs.com/package/@majorgilles/pi-learning-tutor) | Learning-mode tutoring, review loops, and definition overlays for pi. | ⬇ 481/mo | yesterday |
 | 🟢 | [@mcowger/pi-better-messages-cache](https://www.npmjs.com/package/@mcowger/pi-better-messages-cache) | Pi extension: dual cache-breakpoint strategy for Anthropic models — marks both the last assistant tool_use block and the last user message block with cache_control, dramatically improving cache hit ra | ⬇ 341/mo | 2d ago |
-| 🟢 | [@mcowger/pi-strip-volatile](https://www.npmjs.com/package/@mcowger/pi-strip-volatile) | A pi extension that prevents volatile runtime data from being persisted to settings.json | ⬇ 267/mo | 15d ago |
+| 🟢 | [@mcowger/pi-strip-volatile](https://www.npmjs.com/package/@mcowger/pi-strip-volatile) | A pi extension that prevents volatile runtime data from being persisted to settings.json | ⬇ 267/mo | 16d ago |
 | 🟢 | [@melihmucuk/pi-crew](https://www.npmjs.com/package/@melihmucuk/pi-crew) | Non-blocking subagent orchestration for pi coding agent | ⬇ 900/mo | yesterday |
 | 🟢 | [@mrclrchtr/supi-lsp](https://www.npmjs.com/package/@mrclrchtr/supi-lsp) | SuPi ask-user extension — rich questionnaire UI for structured agent-user decisions | ⬇ 100/mo | 24d ago |
 | 🟢 | [@narumitw/pi-jupyter](https://www.npmjs.com/package/@narumitw/pi-jupyter) | Pi extension: right-side Jupyter notebook preview while editing .ipynb files. | ⬇ 298/mo | 8d ago |
@@ -527,7 +527,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [pi-autocontext](https://www.npmjs.com/package/pi-autocontext) | autocontext extension for Pi coding agent — iterative strategy generation, LLM judging, and evaluation tools | ⬇ 582/mo | 13d ago |
 | 🟢 | [pi-autoskills](https://www.npmjs.com/package/pi-autoskills) | Audited autoskills-style installer for pi. Detect stack, discover vetted skills, audit upstream bundles, cache locally, install safely. | ⬇ 141/mo | 10d ago |
 | 🟢 | [pi-banana](https://www.npmjs.com/package/pi-banana) | Generate, edit, and analyze images in pi using Google Nano Banana (image gen) and Gemini Vision (analysis). Inline terminal preview, reference-image editing, auto-save. | ⬇ 592/mo | 2d ago |
-| 🟢 | [pi-bangla-news](https://www.npmjs.com/package/pi-bangla-news) | Pi extension for scraping latest Bangladeshi news headlines via Scrapling MCP server | ⬇ 530/mo | 10d ago |
+| 🟢 | [pi-bangla-news](https://www.npmjs.com/package/pi-bangla-news) | Pi extension for scraping latest Bangladeshi news headlines via Scrapling MCP server | ⬇ 530/mo | 11d ago |
 | 🟢 | [pi-bar](https://www.npmjs.com/package/pi-bar) | Never accidentally run Opus on a typo. Pi footer/statusline showing active model, thinking level, and context usage. | ⬇ 126/mo | yesterday |
 | 🟢 | [pi-bash-image](https://www.npmjs.com/package/pi-bash-image) | Inject images into bash tool results | ⬇ 165/mo | 15d ago |
 | 🟢 | [pi-bench](https://www.npmjs.com/package/pi-bench) | LLM benchmark toolkit for pi coding agent. Probes every available model with real streaming API calls and ranks by latency, cost, and output quality. Provides curated model chain and blacklist for sma | ⬇ 650/mo | today |
@@ -539,7 +539,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [pi-browser-debug](https://www.npmjs.com/package/pi-browser-debug) | Pi extension for debugging active browser sessions via Chrome DevTools Protocol | ⬇ 124/mo | 9d ago |
 | 🟢 | [pi-buddy](https://www.npmjs.com/package/pi-buddy) | An animated ASCII companion that lives beside your Pi input box. Hatches buddies with unique species, stats, and personalities. Reacts to what you're coding. | ⬇ 306/mo | 16d ago |
 | 🟢 | [pi-budget-guard](https://www.npmjs.com/package/pi-budget-guard) | An extension for Pi coding agent that tracks session spend and enforces budget limits. | ⬇ 286/mo | 20d ago |
-| 🟢 | [pi-byterover](https://www.npmjs.com/package/pi-byterover) | Pi ByteRover extension | ⬇ 459/mo | 12d ago |
+| 🟢 | [pi-byterover](https://www.npmjs.com/package/pi-byterover) | Pi ByteRover extension | ⬇ 459/mo | 13d ago |
 | 🟢 | [pi-ca-leash](https://www.npmjs.com/package/pi-ca-leash) | Harness-aware Claude Code and Codex CLI extension for pi | ⬇ 700/mo | 11d ago |
 | 🟢 | [pi-cache-graph](https://www.npmjs.com/package/pi-cache-graph) | Pi extension for visualizing context cache distribution and statistics | ⬇ 426/mo | 12d ago |
 | 🟢 | [pi-cache-timer](https://www.npmjs.com/package/pi-cache-timer) | Footer cache timer extension for Pi | ⬇ 240/mo | 23d ago |
@@ -569,7 +569,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [pi-codex-image-gen](https://www.npmjs.com/package/pi-codex-image-gen) | Image generation for Pi using the ChatGPT Images 2.0 model. | ⬇ 793/mo | 4d ago |
 | 🟢 | [pi-codex-web-search](https://www.npmjs.com/package/pi-codex-web-search) | Pi extension that exposes web search through the local Codex CLI | ⬇ 210/mo | 3d ago |
 | 🟢 | [pi-codexbar](https://www.npmjs.com/package/pi-codexbar) | Pi extension wrapper for CodexBar provider state and controls | ⬇ 953/mo | 17d ago |
-| 🟢 | [pi-collapse-tools](https://www.npmjs.com/package/pi-collapse-tools) | Pi extension that hides tool output by default (expand with Cmd+O / Ctrl+O). | ⬇ 256/mo | 3d ago |
+| 🟢 | [pi-collapse-tools](https://www.npmjs.com/package/pi-collapse-tools) | Pi extension that hides tool output by default (expand with Cmd+O / Ctrl+O). | ⬇ 256/mo | 4d ago |
 | 🟢 | [pi-comment-checker](https://www.npmjs.com/package/pi-comment-checker) | Pi extension that enforces self-documenting code by detecting and blocking unnecessary comments | ⬇ 479/mo | 7d ago |
 | 🟢 | [pi-container-sandbox](https://www.npmjs.com/package/pi-container-sandbox) | Personal staple extension for pi coding-agent — protected paths | ⬇ 267/mo | 13d ago |
 | 🟢 | [pi-context-breadcrumbs](https://www.npmjs.com/package/pi-context-breadcrumbs) | Nested path-sensitive context loading for Pi coding agent. | ⬇ 118/mo | 8d ago |
@@ -767,7 +767,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [pi-rollback](https://www.npmjs.com/package/pi-rollback) | Branch-aware rollback for pi — return to the last relevant point, summarize the detour, and continue from cleaner context. | ⬇ 170/mo | 28d ago |
 | 🟢 | [pi-root-grant](https://www.npmjs.com/package/pi-root-grant) | Pi extension that lets agents request temporary sudo-backed root access with explicit user approval. | ⬇ 115/mo | 2d ago |
 | 🟢 | [pi-safety-modes](https://www.npmjs.com/package/pi-safety-modes) | Pi package providing safety modes for tool-call guardrails | ⬇ 222/mo | 2d ago |
-| 🟢 | [pi-screenshots-picker](https://www.npmjs.com/package/pi-screenshots-picker) | Screenshot picker extension for pi coding agent - quickly select and attach screenshots to your prompts | ⬇ 590/mo | 15d ago |
+| 🟢 | [pi-screenshots-picker](https://www.npmjs.com/package/pi-screenshots-picker) | Screenshot picker extension for pi coding agent - quickly select and attach screenshots to your prompts | ⬇ 590/mo | 16d ago |
 | 🟢 | [pi-secure-env-collect](https://www.npmjs.com/package/pi-secure-env-collect) | Secure env var collection tool for Pi with masked input and destination writers | ⬇ 258/mo | 23d ago |
 | 🟢 | [pi-semantic](https://www.npmjs.com/package/pi-semantic) | Semantic density modes + workflow helpers for Pi (toggle via /sem). | ⬇ 236/mo | 23d ago |
 | 🟢 | [pi-session-context](https://www.npmjs.com/package/pi-session-context) | A pi coding agent extension that tracks and displays session context (worktree, Jira ticket, GitLab MR) in the footer | ⬇ 108/mo | 7d ago |
@@ -809,7 +809,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [pi-system-prompt](https://www.npmjs.com/package/pi-system-prompt) | Display the full pi coding agent system prompt with injected tools, guidelines, context files, and skills in a scrollable overlay | ⬇ 391/mo | 10d ago |
 | 🟢 | [pi-tavily-tools](https://www.npmjs.com/package/pi-tavily-tools) | Tavily tools and status panel for pi | ⬇ 501/mo | 7d ago |
 | 🟢 | [pi-telegram](https://www.npmjs.com/package/pi-telegram) | Pi-Telegram: Bridge Telegram bots to pi coding agent via RPC | ⬇ 521/mo | 2d ago |
-| 🟢 | [pi-telegram-group-topic](https://www.npmjs.com/package/pi-telegram-group-topic) | Control multiple pi sessions from Telegram forum topics | ⬇ 117/mo | 8d ago |
+| 🟢 | [pi-telegram-group-topic](https://www.npmjs.com/package/pi-telegram-group-topic) | Control multiple pi sessions from Telegram forum topics | ⬇ 117/mo | 9d ago |
 | 🟢 | [pi-telemetry-minimal](https://www.npmjs.com/package/pi-telemetry-minimal) | Minimal token usage telemetry for Pi | ⬇ 607/mo | 16d ago |
 | 🟢 | [pi-terminal-browser-search](https://www.npmjs.com/package/pi-terminal-browser-search) | Pi Harness /search extension with system-default and multi-browser support | ⬇ 209/mo | 8d ago |
 | 🟢 | [pi-themes-rose-pine](https://www.npmjs.com/package/pi-themes-rose-pine) | Rosé Pine themes for pi (main, moon, dawn) | ⬇ 125/mo | 17d ago |
@@ -904,7 +904,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [@artale/pi-gcp](https://www.npmjs.com/package/@artale/pi-gcp) | GCP utilities | ⬇ 87/mo | 23d ago |
 | 🟢 | [@artale/pi-hermes](https://www.npmjs.com/package/@artale/pi-hermes) | Self-improving agent for Pi with memory and skills | ⬇ 92/mo | 23d ago |
 | 🟢 | [@artale/pi-huggingface](https://www.npmjs.com/package/@artale/pi-huggingface) | HuggingFace utilities | ⬇ 96/mo | 23d ago |
-| 🟢 | [@artale/pi-infer](https://www.npmjs.com/package/@artale/pi-infer) | Minimum viable free-LLM gateway — stdlib-only Python, no Docker, ~700 LOC | ⬇ 86/mo | 18d ago |
+| 🟢 | [@artale/pi-infer](https://www.npmjs.com/package/@artale/pi-infer) | Minimum viable free-LLM gateway — stdlib-only Python, no Docker, ~700 LOC | ⬇ 86/mo | 19d ago |
 | 🟢 | [@artale/pi-k8s](https://www.npmjs.com/package/@artale/pi-k8s) | Kubernetes utilities | ⬇ 76/mo | 23d ago |
 | 🟢 | [@artale/pi-kdot](https://www.npmjs.com/package/@artale/pi-kdot) | K.Dot notification sounds. Be humble, stack money trees. | ⬇ 89/mo | 8d ago |
 | 🟢 | [@artale/pi-lint](https://www.npmjs.com/package/@artale/pi-lint) | Code linting and fixing | ⬇ 80/mo | 23d ago |
@@ -990,7 +990,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [@whynothugo/pi-notify](https://www.npmjs.com/package/@whynothugo/pi-notify) | Pi extension to emit a terminal bell when the agent ends its turn. | ⬇ 73/mo | 3d ago |
 | 🟢 | [@zgltyq/pi-ask-user](https://www.npmjs.com/package/@zgltyq/pi-ask-user) | Interactive ask_user tool for pi-coding-agent with searchable split-pane selection UI, multi-select, and freeform input | ⬇ 79/mo | 17d ago |
 | 🟢 | [aebrer-dreb](https://github.com/aebrer/dreb) | Provider-agnostic agentic coding harness. Hard fork of pi-mono. | ⭐12 | 2d ago |
-| 🟢 | [pi-aliases](https://www.npmjs.com/package/pi-aliases) | Pi extension that adds command aliases: /clear → /new, /exit → /quit | ⬇ 80/mo | 3d ago |
+| 🟢 | [pi-aliases](https://www.npmjs.com/package/pi-aliases) | Pi extension that adds command aliases: /clear → /new, /exit → /quit | ⬇ 80/mo | 4d ago |
 | 🟢 | [pi-annotated-reply](https://www.npmjs.com/package/pi-annotated-reply) | Annotated reply workflow for pi (model responses, file sources, and git diffs) | ⬇ 76/mo | 5d ago |
 | 🟢 | [pi-banner](https://www.npmjs.com/package/pi-banner) | A rainbow pi banner extension for pi | ⬇ 33/mo | 6d ago |
 | 🟢 | [pi-critique](https://www.npmjs.com/package/pi-critique) | Structured AI critique for writing and code. Pairs well with annotated-reply and markdown-preview but works standalone. | ⬇ 28/mo | 5d ago |
@@ -1236,7 +1236,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [@pavlokrykh/strip-search](https://www.npmjs.com/package/@pavlokrykh/strip-search) | A pi extension for compact DuckDuckGo search results. |  | 7d ago |
 | 🟢 | [@pi-lab/notify](https://www.npmjs.com/package/@pi-lab/notify) | Desktop notification extension for pi coding agent |  | 6d ago |
 | 🟢 | [@porche/pi-usage](https://www.npmjs.com/package/@porche/pi-usage) | Pi Coding Agent extension for tracking session token usage, provider account limits, and historical local consumption. |  | 2d ago |
-| 🟢 | [@pukljak/pi-memory](https://www.npmjs.com/package/@pukljak/pi-memory) | Persistent memory and observation timeline extension for Pi coding agent |  | 3d ago |
+| 🟢 | [@pukljak/pi-memory](https://www.npmjs.com/package/@pukljak/pi-memory) | Persistent memory and observation timeline extension for Pi coding agent |  | 4d ago |
 | 🟢 | [@remnic/plugin-pi](https://www.npmjs.com/package/@remnic/plugin-pi) | Remnic memory extension for Pi Coding Agent |  | 3d ago |
 | 🟢 | [@reqall/pi-plugin](https://www.npmjs.com/package/@reqall/pi-plugin) | Reqall plugin for Pi — persistent semantic memory for AI agents |  | 6d ago |
 | 🟢 | [@rhinos0608/pi-subagents](https://www.npmjs.com/package/@rhinos0608/pi-subagents) | A pi extension that brings Claude Code-style autonomous sub-agents to pi. Fork of @tintinweb/pi-subagents. |  | 2d ago |
@@ -1291,7 +1291,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [pi-footer](https://www.npmjs.com/package/pi-footer) | Configurable, Ultimate multi-line footer/statusline extension for pi |  | 4d ago |
 | 🟢 | [pi-forge](https://www.npmjs.com/package/pi-forge) | Browser workbench for the pi coding agent. Reserved — see https://github.com/Devin-Marks/pi-workbench (rename in progress). |  | 9d ago |
 | 🟢 | [pi-git-things](https://www.npmjs.com/package/pi-git-things) | Pi prompt templates for proposing commit messages and pull request descriptions. |  | 5d ago |
-| 🟢 | [pi-github-identity](https://www.npmjs.com/package/pi-github-identity) | Run selected GitHub CLI actions from Pi through a separate bot identity. |  | 5d ago |
+| 🟢 | [pi-github-identity](https://www.npmjs.com/package/pi-github-identity) | Run selected GitHub CLI actions from Pi through a separate bot identity. |  | 6d ago |
 | 🟢 | [pi-gods](https://www.npmjs.com/package/pi-gods) | Pantheon SDD Agent System — fully autonomous multi-agent pipeline with tool boundary enforcement, file-based handoff, and 13 Roman/Greek deities |  | 6d ago |
 | 🟢 | [pi-gpt-cache](https://www.npmjs.com/package/pi-gpt-cache) | Pi extension that adds prompt_cache_key to OpenAI Responses API requests for better prompt caching. |  | 2d ago |
 | 🟢 | [pi-i18n](https://www.npmjs.com/package/pi-i18n) | LTR-only i18n/l10n platform for pi coding agent UI and extensions. Ships zh-TW first. |  | 23d ago |
@@ -1352,7 +1352,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [pithings-pi-vscode](https://github.com/pithings/pi-vscode) | Minimal VS Code extension for PI Coding Agent. | ⭐96 | 20d ago |
 | 🟢 | [prateekmedia-claude-agent-sdk-pi](https://github.com/prateekmedia/claude-agent-sdk-pi) | Claude agent sdk as a provider for pi | ⭐96 | 11d ago |
 | 🟢 | [Soleone-pi-tasks](https://github.com/Soleone/pi-tasks) | An extension for pi coding agent to manage tasks, via beads or alternative task backends. | ⭐21 | 5d ago |
-| 🟢 | [sonpiaz-hidrix-tools](https://github.com/sonpiaz/hidrix-tools) | Standalone MCP server: web search, social media search, web fetch tools for Claude Code / Pi agent | ⭐38 | 20d ago |
+| 🟢 | [sonpiaz-hidrix-tools](https://github.com/sonpiaz/hidrix-tools) | Standalone MCP server: web search, social media search, web fetch tools for Claude Code / Pi agent | ⭐38 | 21d ago |
 | 🟢 | [telagod-pi-agent-colony](https://github.com/telagod/pi-agent-colony) | Agent Colony for Pi — bootstrap and package distribution for a multi-agent Pi plugin for complex coding tasks. | ⭐65 | 14d ago |
 | 🟢 | [tr-pi](https://www.npmjs.com/package/tr-pi) | Umbrella Pi package bundling pi-qq, pi-chrome, and trifecta-footer. |  | 6d ago |
 | 🟢 | [VenTheZone-pi-dots](https://github.com/VenTheZone/pi-dots) | All the skills you'll need for AI-powered development with pi-coding-agent. 60+ skills covering research, content, project management, debugging, and more. Includes external-scout for implementation p | ⭐41 | 4d ago |
@@ -1962,7 +1962,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟡 | [gooyoung-pi-langfuse](https://github.com/gooyoung/pi-langfuse) | langfuse extension for pi-coding-agent | ⭐1 | yesterday |
 | 🟡 | [gwelinder-pi-cloudflare-codemode](https://github.com/gwelinder/pi-cloudflare-codemode) | Pi extension and Wrangler-provisioned Cloudflare Worker template for agent-authored Cloudflare operations via a codemode sandbox. | ⭐1 | 14d ago |
 | 🟡 | [it-ony-pi-session-context](https://github.com/it-ony/pi-session-context) | A pi coding agent extension that tracks and displays session context (worktree, Jira ticket, GitLab MR) in the footer | ⭐2 | 7d ago |
-| 🟡 | [jandrikus-pi-security-gates](https://github.com/jandrikus/pi-security-gates) | Tiered permissions gate and project-boundary security gate extensions for the Pi coding agent harness | ⭐1 | 15d ago |
+| 🟡 | [jandrikus-pi-security-gates](https://github.com/jandrikus/pi-security-gates) | Tiered permissions gate and project-boundary security gate extensions for the Pi coding agent harness | ⭐1 | 16d ago |
 | 🟡 | [jessedc-pi-brave-search-extension](https://github.com/jessedc/pi-brave-search-extension) | Brave Search web search extension for the Pi coding agent — single unified web_search tool wrapping bx | ⭐1 | 8d ago |
 | 🟡 | [joeygibson-pi-extensions](https://github.com/joeygibson/pi-extensions) | Extensions for the pi coding agent | ⭐4 | 6d ago |
 | 🟡 | [jongirard-pi-grove](https://github.com/jongirard/pi-grove) | Plan-aware agent orchestration for Pi. Grove reads a structured markdown plan, parses it into work streams with dependencies, and orchestrates parallel AI agents to execute them — all monitored throug | ⭐5 | ~1mo ago |
@@ -1988,7 +1988,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟡 | [wanderingspirit03-pi-math-render](https://github.com/wanderingspirit03/pi-math-render) | LaTeX → Unicode math renderer extension for pi (pi-coding-agent) | ⭐1 | 27d ago |
 | 🟡 | [wenkil-pi-plan-runtime](https://github.com/wenkil/pi-plan-runtime) | A dedicated Plan Execution Runtime for Pi Coding Agent. Pure, reusable, and source-first engine for scheduling multi-step agent workflows in serial or parallel without business state coupling. | ⭐1 | 8d ago |
 | 🟡 | [zach-source-pi-agent-extensions](https://github.com/zach-source/pi-agent-extensions) | Pi coding agent extensions (graphiti, heartbeat) | ⭐6 | 2mo ago |
-| 🟡 | [Zetaphor-pi-webui](https://github.com/Zetaphor/pi-webui) | A full-stack web interface for the Pi coding agent, providing browser access to a system-level Pi agent with bash, file read/write/edit, and extension tools. | ⭐4 | 12d ago |
+| 🟡 | [Zetaphor-pi-webui](https://github.com/Zetaphor/pi-webui) | A full-stack web interface for the Pi coding agent, providing browser access to a system-level Pi agent with bash, file read/write/edit, and extension tools. | ⭐4 | 13d ago |
 | 🟡 | [bparlan-pi-specdriven-agenticengineer](https://github.com/bparlan/pi-specdriven-agenticengineer) | My global Pi.dev / pi-coding-agent setup for Spec-Driven Agentic Engineering — extensions, skills, prompts, memory files, reflect config + one-click restore | ⭐19 | 2mo ago |
 | 🟡 | [jackoske-touch-grass-pi](https://github.com/jackoske/touch-grass-pi) | Break reminder extension for pi coding agent — animated session timer so you actually eat and touch grass | ⭐10 | ~1mo ago |
 | 🟡 | [v2nic-pi-caveman](https://github.com/v2nic/pi-caveman) | Caveman mode for Pi coding agent - ultra-compressed communication that cuts ~75% of output tokens | ⭐34 | ~1mo ago |
@@ -2047,7 +2047,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟡 | [KotDath-absolute-pi-nema](https://github.com/KotDath/absolute-pi-nema) | My pi agent extensions pack |  | 12d ago |
 | 🟡 | [KristjanPikhof-pi-yaml-hooks](https://github.com/KristjanPikhof/pi-yaml-hooks) |   YAML hook automation for the PI coding agent: tool guards, session hooks, prompts, notifications, and bash actions. |  | 18d ago |
 | 🟡 | [kschltz-pi-oac](https://github.com/kschltz/pi-oac) | OpenAgents Control (OAC) — plan-first, context-aware workflow with approval gates for the pi coding agent |  | 21d ago |
-| 🟡 | [kuyavinny-pi-planning-with-files](https://github.com/kuyavinny/pi-planning-with-files) | Pi-native adaptation of planning-with-files — extension + skill for durable task planning in Pi Coding Agent |  | 12d ago |
+| 🟡 | [kuyavinny-pi-planning-with-files](https://github.com/kuyavinny/pi-planning-with-files) | Pi-native adaptation of planning-with-files — extension + skill for durable task planning in Pi Coding Agent |  | 13d ago |
 | 🟡 | [leninkhaidem-pi-crew](https://github.com/leninkhaidem/pi-crew) | Sub-agent extension for pi (private; under verification) |  | 17d ago |
 | 🟡 | [lenstr-pi-rich-terminal-ui](https://github.com/lenstr/pi-rich-terminal-ui) | Pi extension: render rich terminal UI specs including charts, dashboards, tables, metrics, and diagrams |  | 17d ago |
 | 🟡 | [leohenon-pi-claude-agent-sdk](https://github.com/leohenon/pi-claude-agent-sdk) | pi extension that uses Claude Agent SDK for inference while pi executes tools |  | ~1mo ago |
@@ -2140,7 +2140,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟡 | [bwks-pi-planner](https://github.com/bwks/pi-planner) | Planning extension for Pi coding agent |  | 11d ago |
 | 🟡 | [c10l-pi-opencode-serve-api](https://github.com/c10l/pi-opencode-serve-api) | OpenCode serve API compatibility layer for Pi agent |  | 29d ago |
 | 🟡 | [c4iov1-pi-graphify](https://github.com/c4iov1/pi-graphify) | Knowledge graphs, always-on for pi coding agents |  | 2d ago |
-| 🟡 | [CanerGngr-pi-obsidian-extensions](https://github.com/CanerGngr/pi-obsidian-extensions) | pi extensions that plug Obsidian into the pi coding agent: capture, deepen, inbox processing, cross-session memory. |  | 20d ago |
+| 🟡 | [CanerGngr-pi-obsidian-extensions](https://github.com/CanerGngr/pi-obsidian-extensions) | pi extensions that plug Obsidian into the pi coding agent: capture, deepen, inbox processing, cross-session memory. |  | 21d ago |
 | 🟡 | [CaptCanadaMan-pi-ollama-native](https://github.com/CaptCanadaMan/pi-ollama-native) | Native Ollama provider for pi coding agent — original fork-based prototype, superseded by pi-ollama (the extension) |  | 13d ago |
 | 🟡 | [CaptCanadaMan-pi-rpc-bridge](https://github.com/CaptCanadaMan/pi-rpc-bridge) | HTTP + WebSocket bridge for pi-mono's RPC mode. Drive the pi coding agent remotely from any client, over any transport. |  | 9d ago |
 | 🟡 | [ch0udry-termdraw-pi](https://github.com/ch0udry/termdraw-pi) | Standalone installable fork of @termdraw/pi for Pi package compatibility |  | 6d ago |
@@ -2160,7 +2160,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟡 | [CodyBontecou-pi-phone-mode](https://github.com/CodyBontecou/pi-phone-mode) | Compact Pi coding-agent theme and extension for phone + tmux + mosh workflows |  | 3d ago |
 | 🟡 | [cole-pi-jj](https://github.com/cole/pi-jj) | jj extension for pi coding agent |  | 18d ago |
 | 🟡 | [CoreyCole-pi-deterministic-docs](https://github.com/CoreyCole/pi-deterministic-docs) | Pi extension that deterministically injects nearest project docs when files are read |  | 16d ago |
-| 🟡 | [Corythebeast7-pi-bash-guard](https://github.com/Corythebeast7/pi-bash-guard) | A pi coding agent extension that guards bash execution with LLM-powered safety checks |  | today |
+| 🟡 | [Corythebeast7-pi-bash-guard](https://github.com/Corythebeast7/pi-bash-guard) | A pi coding agent extension that guards bash execution with LLM-powered safety checks |  | yesterday |
 | 🟡 | [csalvato-pi-config-personal](https://github.com/csalvato/pi-config-personal) | Personal pi coding agent config — extensions, skills, and agents |  | 17d ago |
 | 🟡 | [cyberCharl-pi-vault-agent](https://github.com/cyberCharl/pi-vault-agent) | Pi extension for scoped markdown-vault navigation, graph analysis, backlinks, note stats, recent notes, and safe rename workflows. |  | ~1mo ago |
 | 🟡 | [danecando-pi-auto-handoff](https://github.com/danecando/pi-auto-handoff) | Auto-handoff extension for pi coding agent — transfers context to a fresh session when a conversation gets long |  | 18d ago |
@@ -2269,7 +2269,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟡 | [SteelPh0enix-pi-agent-config](https://github.com/SteelPh0enix/pi-agent-config) | My config files and extensions for Pi agent |  | 4d ago |
 | 🟡 | [stefanerdmann-pi-security-scanner](https://github.com/stefanerdmann/pi-security-scanner) | Extension for pi coding agent. Analyzes third-party pi extensions for threats including data exfiltration, arbitrary execution, filesystem abuse, network communication, privilege escalation, obfuscati |  | 28d ago |
 | 🟡 | [steimbyte-pi-agent-switch](https://github.com/steimbyte/pi-agent-switch) | OpenCode-style primary agent switching for pi coding agent |  | 18d ago |
-| 🟡 | [stgrue-pi-extensions](https://github.com/stgrue/pi-extensions) | Extensions for the Pi coding agent |  | 9d ago |
+| 🟡 | [stgrue-pi-extensions](https://github.com/stgrue/pi-extensions) | Extensions for the Pi coding agent |  | 10d ago |
 | 🟡 | [sven1103-pi-agent-collections](https://github.com/sven1103/pi-agent-collections) | My personal collections of skills and extensions for pi agent |  | 24d ago |
 | 🟡 | [syntheticrecon-pi-coding-agent-packages](https://github.com/syntheticrecon/pi-coding-agent-packages) | Template for building publishable Pi Coding Agent packages with extensions, skills, prompts, and themes. |  | 5d ago |
 | 🟡 | [syxc-pi-ext](https://github.com/syxc/pi-ext) | Extensions for pi coding agent. |  | 2d ago |
@@ -2653,7 +2653,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🔴 | [pi-ask-me](https://www.npmjs.com/package/pi-ask-me) | A unique question/interview tool for pi coding agent with branched chats within the question interface |  | 3mo ago |
 | 🔴 | [pi-ask-tool-extension](https://www.npmjs.com/package/pi-ask-tool-extension) | Ask tool extension package for pi |  | 10d ago |
 | 🔴 | [pi-ask-user](https://www.npmjs.com/package/pi-ask-user) | Interactive decision-gating extension for pi — lets AI agents ask users questions with multiple-choice and freeform answers |  | 4d ago |
-| 🔴 | [pi-bash-readonly](https://www.npmjs.com/package/pi-bash-readonly) | Sandboxed read-only bash for Pi agents via bwrap |  | 22d ago |
+| 🔴 | [pi-bash-readonly](https://www.npmjs.com/package/pi-bash-readonly) | Sandboxed read-only bash for Pi agents via bwrap |  | 23d ago |
 | 🔴 | [pi-browser-cdp-extension](https://www.npmjs.com/package/pi-browser-cdp-extension) | A real-browser CDP execution extension for Pi agents. |  | yesterday |
 | 🔴 | [pi-browser-harness](https://www.npmjs.com/package/pi-browser-harness) | Browser control extension for pi — navigate, click, type, screenshot, and extract data from real Chrome via CDP |  | 7d ago |
 | 🔴 | [pi-cache-ttl-config](https://www.npmjs.com/package/pi-cache-ttl-config) | Dynamically switch the Anthropic prompt-cache TTL between 5m and 1h mid-conversation in the pi coding agent |  | 17d ago |
@@ -2800,7 +2800,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🔴 | [pi-status](https://www.npmjs.com/package/pi-status) | Pi extension that shows a terminal tab title spinner while pi is working |  | 18d ago |
 | 🔴 | [pi-sub-agent](https://www.npmjs.com/package/pi-sub-agent) | an extension for Pi agent that provides sub-agent functionality. |  | today |
 | 🔴 | [pi-subdir-context](https://www.npmjs.com/package/pi-subdir-context) | Automatically load AGENTS.md context from subdirectories in pi coding agent |  | 7d ago |
-| 🔴 | [pi-super-curl](https://www.npmjs.com/package/pi-super-curl) | pi extension to empower a curl request with coding agent capabilities (slopcoded) |  | 15d ago |
+| 🔴 | [pi-super-curl](https://www.npmjs.com/package/pi-super-curl) | pi extension to empower a curl request with coding agent capabilities (slopcoded) |  | 16d ago |
 | 🔴 | [pi-supervisor](https://www.npmjs.com/package/pi-supervisor) | A Pi-Agent extension that supervises the coding agent and steers it toward a defined outcome. |  | 10d ago |
 | 🔴 | [pi-teammate](https://www.npmjs.com/package/pi-teammate) | A pi extension that turns multiple pi sessions into a collaborative team of AI agents. Instead of a top-down orchestrator dispatching tasks to subordinate subagents, pi-teammate creates a peer network |  | 25d ago |
 | 🔴 | [pi-telebridge](https://www.npmjs.com/package/pi-telebridge) | A pi extension that creates a two-way relay between your active pi coding agent session and a Telegram bot. |  | 2mo ago |
@@ -2819,7 +2819,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🔴 | [pi-web-utils](https://www.npmjs.com/package/pi-web-utils) | Efficient Web/github search and fetch extension for pi coding agent |  | 3mo ago |
 | 🔴 | [pi-wechat](https://www.npmjs.com/package/pi-wechat) | Add Wechat Channel For Your Pi Agent |  | ~1mo ago |
 | 🔴 | [pi-whisper-voice](https://www.npmjs.com/package/pi-whisper-voice) | Voice interface for the Pi coding agent |  | 17d ago |
-| 🔴 | [pi-wierd-statusline](https://www.npmjs.com/package/pi-wierd-statusline) | pi coding agent extensions |  | today |
+| 🔴 | [pi-wierd-statusline](https://www.npmjs.com/package/pi-wierd-statusline) | pi coding agent extensions |  | yesterday |
 | 🔴 | [pi-workflow-agent](https://www.npmjs.com/package/pi-workflow-agent) | Generic issue, planning, memory, and verification workflow helper for Pi. |  | 14d ago |
 | 🔴 | [pi-workspace-history](https://www.npmjs.com/package/pi-workspace-history) | Workspace history extension for @mariozechner/pi-coding-agent |  | 4d ago |
 | 🔴 | [pi-workstation](https://www.npmjs.com/package/pi-workstation) | Personal pi agent setup |  | ~1mo ago |
@@ -3022,7 +3022,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟢 | [trifecta-footer](https://www.npmjs.com/package/trifecta-footer) | Never accidentally run Opus on a typo. Pi footer for model, thinking, and context. |  | 6d ago |
 | 🟢 | [jpenilla-BubbleBuddy](https://github.com/jpenilla/BubbleBuddy) | BubbleBuddy is a friendly Discord AI companion powered by Pi, Effect, and discord.js | ⭐1 | yesterday |
 | 🟢 | [MattFlower-tempest](https://github.com/MattFlower/tempest) | Tempest is a macOS Desktop Application for Claude, Codex, and Pi that helps maintain your focus | ⭐3 | 2d ago |
-| 🟢 | [octalpixel-mastractl](https://github.com/octalpixel/mastractl) | Opinionated AI agent control plane: Mastra shell + pi-agent-core loop + Paperclip-shape control plane | ⭐1 | 24d ago |
+| 🟢 | [octalpixel-mastractl](https://github.com/octalpixel/mastractl) | Opinionated AI agent control plane: Mastra shell + pi-agent-core loop + Paperclip-shape control plane | ⭐1 | 25d ago |
 | 🟢 | [perminder-klair-locca](https://github.com/perminder-klair/locca) | A TUI around llama.cpp for running, managing, and benchmarking local GGUF models and launching the pi coding agent against your local server. | ⭐5 | 3d ago |
 | 🟢 | [TOGAF-TURBO-pi-coding-agent-learning](https://github.com/TOGAF-TURBO/pi-coding-agent-learning) |  | ⭐1 | 2d ago |
 | 🟡 | [@actant/pi](https://www.npmjs.com/package/@actant/pi) | Pi Agent backend for the Actant platform — built on pi-agent-core and pi-ai | ⬇ 84/mo | 3mo ago |
@@ -3089,7 +3089,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟡 | [thelobsterpinchy-pinchy-dev](https://github.com/thelobsterpinchy/pinchy-dev) | Local-first autonomous coding agent workspace built on Pi with dashboard, API, worker, and browser debugging workflows. |  | 22d ago |
 | 🟡 | [vdemeester-radian](https://github.com/vdemeester/radian) | Analytics and usage insights for pi-coding-agent sessions |  | 21d ago |
 | 🟡 | [alivault-pico](https://github.com/alivault/pico) | Pico is a local, keyboard-friendly browser workspace for Pi coding-agent sessions. |  | yesterday |
-| 🟡 | [azs06-my-pi](https://github.com/azs06/my-pi) | My Personal Claw Using Pi-Agent | ⭐1 | 18d ago |
+| 🟡 | [azs06-my-pi](https://github.com/azs06/my-pi) | My Personal Claw Using Pi-Agent | ⭐1 | 19d ago |
 | 🟡 | [Caho1-pi](https://github.com/Caho1/pi) | PI agent platform |  | 5d ago |
 | 🟡 | [CyanAutomation-kaseki-agent](https://github.com/CyanAutomation/kaseki-agent) | Kaseki is a proof-of-concept ephemeral coding-agent runner. Each run is a numbered, disposable container instance such as kaseki-1 or kaseki-2. This template uses the Pi coding-agent CLI with OpenRout |  | today |
 | 🟡 | [dcostap-pi-coding-agent-gui-office-wrapper](https://github.com/dcostap/pi-coding-agent-gui-office-wrapper) |  |  | 2d ago |
@@ -3205,7 +3205,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟡 | [LabidySabidy-pi-agent-harness](https://github.com/LabidySabidy/pi-agent-harness) |  |  | 8d ago |
 | 🟡 | [lawrencewzen-hero-coding](https://github.com/lawrencewzen/hero-coding) | Minimal autonomous coding agent MVP — drop user stories in inbox/, get git commits out. Built on top of pi-coding-agent. |  | 16d ago |
 | 🟡 | [lazzarello-pi-coding-kit](https://github.com/lazzarello/pi-coding-kit) | My customization for the pi-coding-agent |  | 12d ago |
-| 🟡 | [MauriceElliott-GuinnessPi](https://github.com/MauriceElliott/GuinnessPi) | A pi configuration aimed at close to feature parity with Github Copilot with some nice extras. |  | 6d ago |
+| 🟡 | [MauriceElliott-GuinnessPi](https://github.com/MauriceElliott/GuinnessPi) | A pi configuration aimed at close to feature parity with Github Copilot with some nice extras. |  | 7d ago |
 | 🟡 | [MeatyAri-pi-agents](https://github.com/MeatyAri/pi-agents) | Personal AI agents for language learning, productivity, and everyday tasks |  | 10d ago |
 | 🟡 | [michalvankodev-my-pi-agent](https://github.com/michalvankodev/my-pi-agent) | Configuration files for my `pi` agent |  | 20d ago |
 | 🟡 | [mooncos-pi-setup](https://github.com/mooncos/pi-setup) | My custom pi-coding-agent setup |  | yesterday |
@@ -3280,7 +3280,7 @@ Status: 🟢 Active · 🟡 Maintained · 🟠 Stale · 🔴 Dead
 | 🟡 | [yagaltd-pi-image-classify](https://github.com/yagaltd/pi-image-classify) | Image classification and cataloging for pi-coding-agent. |  | ~1mo ago |
 | 🟠 | [aadishv-pi-agy](https://github.com/aadishv/pi-agy) | Vibe coded minimal CLI to use Antigravity OAuth models via Pi coding agent. Heavily WIP | ⭐1 | 5mo ago |
 | 🟠 | [linuswolff-dot-pi](https://github.com/linuswolff/dot-pi) | Pi coding agent config |  | 3mo ago |
-| 🔴 | [Agent Sandboxes - The Full Landscape](https://engine.build/lab/agent-sandboxes) | Every AI agent sandbox provider compared. Isolation, cold starts, persistence, pricing, and what makes each one different. |  | today |
+| 🟠 | [Agent Sandboxes - The Full Landscape](https://engine.build/lab/agent-sandboxes) | Every AI agent sandbox provider compared. Isolation, cold starts, persistence, pricing, and what makes each one different. |  | today |
 | 🔴 | [Pi-Eye-camera-connection](https://github.com/Pi-Eye/camera-connection) | Package for connecting with Pi-Eye camera |  | 3y ago |
 | 🔴 | [Pi-Eye-client-connection-server](https://github.com/Pi-Eye/client-connection-server) | Package for connecting with Pi-Eye server |  | 3y ago |
 | 🔴 | [@marcfargas/brainiac](https://www.npmjs.com/package/@marcfargas/brainiac) | Persistent, searchable agent knowledge store for pi — learn, connect, recall |  | 3mo ago |
